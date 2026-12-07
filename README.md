@@ -10,3 +10,4 @@
 </div>
 
 Metaphor ReFantazio PC trainer with infinite MAG, archetype XP multiplier, and time freeze
+ 
